@@ -15,4 +15,12 @@ export const posts: Post[] = [
     title: "Post kedua",
     content: "content 2",
   },
+  {
+    id : 3,
+    title: "kingkong",
+    content:"woiking"
+  },
 ];
+
+
+
